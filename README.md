@@ -1,2 +1,2 @@
 # sliding_puzzle
-Résout un nxn 
+Résout un taquine nxn 
